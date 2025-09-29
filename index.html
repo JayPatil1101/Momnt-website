@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scroll Video Pages</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Glassmorphism Header -->
+  <header class="glass-header">
+    <div class="header-logo">
+      <img src="ChatGPT Image Sep 16, 2025, 01_54_19 PM.png" alt="Logo" class="logo-img">
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-container">
+      <div class="nav-item" data-target="page-1">Home</div>
+      <div class="nav-item" data-target="page-7">Purchase</div>
+      <div class="nav-item" data-target="page-6">Investors</div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="page-1" class="section blank-section" aria-label="Page 1"></section>
+
+    <section id="page-2" class="section scrub-section" data-scrub="true" aria-label="Page 2">
+      <div class="sticky">
+        <div class="frame frame-2">
+          <video id="video-2" class="video" muted playsinline preload="metadata" data-behavior="scrub"
+            data-desktop="2/9_16.mp4"
+            data-tablet="2/9_16-2.mp4"
+            data-phone="2/9_16-3.mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-3" class="section scrub-section" data-scrub="true" aria-label="Page 3">
+      <div class="sticky">
+        <div class="frame frame-3">
+          <video id="video-3" class="video" muted playsinline preload="metadata" data-behavior="scrub"
+            data-desktop="3/Scene.mp4"
+            data-tablet="3/Scene-2.mp4"
+            data-phone="3/Scene-3.mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-4" class="section once-section" aria-label="Page 4">
+      <div class="sticky">
+        <div class="frame frame-4">
+          <video id="video-4" class="video" muted playsinline preload="metadata" data-behavior="once" data-freeze="true"
+            data-desktop="4/Animated-Line-Chart_-Blue-[remix].mp4"
+            data-tablet="4/Animated-Line-Chart_-Blue-[remix]-2.mp4"
+            data-phone="4/Animated-Line-Chart_-Blue-[remix]-3.mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-5" class="section loop-section" aria-label="Page 5">
+      <div class="sticky">
+        <video id="video-5" class="video" muted playsinline preload="metadata" data-behavior="loop"
+          data-desktop="5/Frame-32.mp4"
+          data-tablet="5/Frame-33.mp4"
+          data-phone="5/Frame-34.mp4">
+        </video>
+      </div>
+    </section>
+
+    <section id="page-6" class="section once-section" aria-label="Page 6">
+      <div class="sticky">
+        <div class="frame">
+          <video id="video-6" class="video" muted playsinline preload="metadata" data-behavior="once" data-freeze="true"
+            data-desktop="6/16_10.mp4"
+            data-tablet="6/4_5-2.mp4"
+            data-phone="6/4_5.mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="page-7" class="section scrub-section" data-scrub="true" aria-label="Page 7">
+      <div class="sticky">
+        <video id="video-7" class="video" muted playsinline preload="metadata" data-behavior="scrub"
+          data-desktop="7/Showcase.mp4"
+          data-tablet="7/Showcase-2.mp4"
+          data-phone="7/Showcase-3.mp4">
+        </video>
+        <!-- Overlay follow button at bottom center of the video -->
+        <div class="overlay-follow">
+          <button type="button" class="btn" id="btn-follow">Follow us</button>
+        </div>
+      </div>
+    </section>
+    
+  </main>
+
+  <!-- Glassmorphism Footer -->
+  <footer class="glass-footer simple-footer" role="contentinfo">
+    <div class="footer-inline">
+      <a href="#" class="footer-link">Privacy</a>
+      <a href="#" class="footer-link">Terms</a>
+      <a href="#" class="footer-link">Contact</a>
+      <span class="copyright">&copy; 2024 Your Company</span>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+  <noscript>
+    <div style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#000;color:#fff;">
+      Please enable JavaScript to view this site.
+    </div>
+  </noscript>
+  </body>
+  </html>
+
